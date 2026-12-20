@@ -1,9 +1,0 @@
-Peta wilayah berwarna membutuhkan GeoJSON batas kabupaten/kota Jawa Timur (38 fitur).
-Simpan sebagai:  data/jatim_kabkota.geojson   (file .geojson / .json lain di folder ini juga akan dicari otomatis)
-
-Pencocokan nama otomatis. Properti yang dikenali, contoh:
-  - nama lengkap: "Kabupaten Bangkalan", "Kota Surabaya" (juga huruf besar atau "Kab. Bangkalan")
-  - nama inti + tipe: NAME_2 = "Malang" dengan TYPE_2 = "Kota"/"Kabupaten" (atau ENGTYPE_2 = "City"/"Regency")
-Jika ada wilayah yang tidak cocok, aplikasi menampilkan daftarnya di bawah peta.
-
-Tanpa file ini aplikasi tetap berjalan; panel peta menyediakan tombol untuk memuat GeoJSON langsung dari browser.
