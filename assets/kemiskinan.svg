@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<defs>
+<linearGradient id="n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A5A86"/><stop offset="1" stop-color="#1D2744"/></linearGradient>
+<linearGradient id="n2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2A365C"/><stop offset="1" stop-color="#18213B"/></linearGradient>
+<linearGradient id="y" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset="1" stop-color="#F2A93B"/></linearGradient>
+<linearGradient id="o" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1B8"/><stop offset="1" stop-color="#E7A62F"/></linearGradient>
+<linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D3D9E6"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8FA8"/><stop offset="1" stop-color="#E0456B"/></linearGradient>
+<linearGradient id="bl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9FD0FF"/><stop offset="1" stop-color="#3F7FDB"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FE0A0"/><stop offset="1" stop-color="#2F9E5E"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1B8"/><stop offset="1" stop-color="#E5A12B"/></linearGradient>
+<linearGradient id="c2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C98A1C"/><stop offset="1" stop-color="#F0B64A"/></linearGradient>
+<linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4B5B86"/><stop offset="1" stop-color="#1B2542"/></linearGradient>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FD0FF"/><stop offset="1" stop-color="#5E9CE6"/></linearGradient>
+<filter id="b"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<ellipse cx="150" cy="276" rx="118" ry="11" fill="#000" opacity=".2" filter="url(#b)"/>
+<!-- dompet -->
+<rect x="34" y="120" width="170" height="130" rx="22" fill="url(#p)"/>
+<path d="M34 150 Q34 120 64 120 L180 120 Q204 120 204 144" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+<rect x="150" y="168" width="82" height="46" rx="16" fill="url(#bl)"/><circle cx="176" cy="191" r="8" fill="#fff"/>
+<rect x="52" y="104" width="120" height="30" rx="10" fill="url(#gr)" transform="rotate(-8 112 119)"/>
+<!-- koin -->
+<g><ellipse cx="238" cy="258" rx="40" ry="12" fill="url(#c2)"/><rect x="198" y="240" width="80" height="18" fill="url(#c2)"/><ellipse cx="238" cy="240" rx="40" ry="12" fill="url(#c)"/>
+<ellipse cx="238" cy="240" rx="26" ry="7" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"/></g>
+<circle cx="236" cy="86" r="30" fill="url(#c)"/><circle cx="236" cy="86" r="19" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="4"/>
+<path d="M236 74 L236 98 M228 82 Q236 72 244 82 M228 92 Q236 102 244 92" fill="none" stroke="#E5A12B" stroke-width="4" stroke-linecap="round"/>
+<circle cx="204" cy="40" r="11" fill="url(#c)" opacity=".9"/>
+</svg>

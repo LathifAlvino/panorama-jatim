@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<defs>
+<linearGradient id="h" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD0DA"/><stop offset="0.35" stop-color="#FF7B98"/><stop offset="1" stop-color="#D93B66"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE9B8"/><stop offset="1" stop-color="#E8A94B"/></linearGradient>
+<filter id="b"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<ellipse cx="150" cy="274" rx="92" ry="12" fill="#000" opacity=".22" filter="url(#b)"/>
+<path d="M150 252 C48 188 30 112 88 84 C122 68 146 86 150 106 C154 86 178 68 212 84 C270 112 252 188 150 252 Z" fill="url(#h)"/>
+<path d="M82 100 C92 88 110 84 124 92" stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none" opacity=".55"/>
+<polyline points="52,170 104,170 122,134 146,206 166,150 182,170 248,170" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236 50 L236 118 C236 140 214 140 214 122" stroke="url(#c)" stroke-width="12" stroke-linecap="round" fill="none"/>
+<circle cx="64" cy="58" r="9" fill="#fff" opacity=".8"/><circle cx="96" cy="34" r="5" fill="#fff" opacity=".6"/>
+</svg>

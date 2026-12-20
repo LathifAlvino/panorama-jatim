@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<defs>
+<linearGradient id="n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A5A86"/><stop offset="1" stop-color="#1D2744"/></linearGradient>
+<linearGradient id="n2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2A365C"/><stop offset="1" stop-color="#18213B"/></linearGradient>
+<linearGradient id="y" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset="1" stop-color="#F2A93B"/></linearGradient>
+<linearGradient id="o" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1B8"/><stop offset="1" stop-color="#E7A62F"/></linearGradient>
+<linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D3D9E6"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8FA8"/><stop offset="1" stop-color="#E0456B"/></linearGradient>
+<linearGradient id="bl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9FD0FF"/><stop offset="1" stop-color="#3F7FDB"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FE0A0"/><stop offset="1" stop-color="#2F9E5E"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1B8"/><stop offset="1" stop-color="#E5A12B"/></linearGradient>
+<linearGradient id="c2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C98A1C"/><stop offset="1" stop-color="#F0B64A"/></linearGradient>
+<linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4B5B86"/><stop offset="1" stop-color="#1B2542"/></linearGradient>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FD0FF"/><stop offset="1" stop-color="#5E9CE6"/></linearGradient>
+<filter id="b"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<ellipse cx="150" cy="280" rx="120" ry="11" fill="#000" opacity=".2" filter="url(#b)"/>
+<rect x="54" y="52" width="106" height="212" rx="20" fill="url(#p)"/>
+<rect x="63" y="70" width="88" height="170" rx="9" fill="url(#sc)"/>
+<rect x="88" y="58" width="38" height="5" rx="2.5" fill="#0F1630" opacity=".7"/>
+<circle cx="107" cy="252" r="5" fill="#fff" opacity=".6"/>
+<g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M80 142 Q107 114 134 142"/><path d="M67 126 Q107 88 147 126" opacity=".8"/></g>
+<circle cx="107" cy="160" r="7" fill="#fff"/>
+<!-- tablet redup tanpa sinyal -->
+<g transform="rotate(8 220 200)"><rect x="176" y="146" width="92" height="116" rx="14" fill="#8F9BB8"/><rect x="184" y="156" width="76" height="92" rx="7" fill="#C9D1E6"/>
+<g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"><path d="M200 206 Q222 186 244 206"/></g><circle cx="222" cy="218" r="5" fill="#fff"/>
+<line x1="198" y1="170" x2="246" y2="236" stroke="#E0456B" stroke-width="7" stroke-linecap="round"/></g>
+<circle cx="240" cy="92" r="28" fill="url(#c)"/>
+<g fill="none" stroke="#fff" stroke-width="4" stroke-opacity=".85"><circle cx="240" cy="92" r="16"/><ellipse cx="240" cy="92" rx="7" ry="16"/><line x1="224" y1="92" x2="256" y2="92"/></g>
+</svg>

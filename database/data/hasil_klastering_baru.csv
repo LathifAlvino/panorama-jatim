@@ -1,0 +1,39 @@
+kabupaten_kota,keluhan_kesehatan,keluhan_terganggu_aktivitas,rata2_lama_rawat_inap,klaster,label,tahun_data
+Kabupaten Bangkalan,12.92,6.81,3.08,0,Keluhan Rendah,2025
+Kabupaten Banyuwangi,32.4,14.98,4.38,1,Keluhan Tinggi,2025
+Kabupaten Blitar,43.37,18.58,4.54,1,Keluhan Tinggi,2025
+Kabupaten Bojonegoro,25.54,8.51,5.01,2,Rawat Inap Lama,2025
+Kabupaten Bondowoso,39.1,15.11,4.28,1,Keluhan Tinggi,2025
+Kabupaten Gresik,30.02,8.7,5.44,2,Rawat Inap Lama,2025
+Kabupaten Jember,36.48,14.72,4.14,1,Keluhan Tinggi,2025
+Kabupaten Jombang,38.13,16.24,4.38,1,Keluhan Tinggi,2025
+Kabupaten Kediri,30.43,15.91,4.93,1,Keluhan Tinggi,2025
+Kabupaten Lamongan,26.93,10.83,4.68,0,Keluhan Rendah,2025
+Kabupaten Lumajang,23.61,9.52,3.78,0,Keluhan Rendah,2025
+Kabupaten Madiun,30.6,12.61,4.39,0,Keluhan Rendah,2025
+Kabupaten Magetan,34.19,15.96,4.91,1,Keluhan Tinggi,2025
+Kabupaten Malang,27.34,9.76,5.33,2,Rawat Inap Lama,2025
+Kabupaten Mojokerto,31.75,14.08,5.07,1,Keluhan Tinggi,2025
+Kabupaten Nganjuk,40.45,16.4,4.99,1,Keluhan Tinggi,2025
+Kabupaten Ngawi,27.82,12.87,4.85,0,Keluhan Rendah,2025
+Kabupaten Pacitan,27.1,10.3,3.64,0,Keluhan Rendah,2025
+Kabupaten Pamekasan,25.75,13.9,4.22,0,Keluhan Rendah,2025
+Kabupaten Pasuruan,25.15,8.64,4.4,0,Keluhan Rendah,2025
+Kabupaten Ponorogo,38.85,19.6,5.25,1,Keluhan Tinggi,2025
+Kabupaten Probolinggo,35.15,14.37,3.88,1,Keluhan Tinggi,2025
+Kabupaten Sampang,35.23,19.86,5.77,1,Keluhan Tinggi,2025
+Kabupaten Sidoarjo,27.84,8.97,4.79,0,Keluhan Rendah,2025
+Kabupaten Situbondo,31.57,13.43,4.58,1,Keluhan Tinggi,2025
+Kabupaten Sumenep,27.83,14.64,4.16,0,Keluhan Rendah,2025
+Kabupaten Trenggalek,25.29,13.77,4.53,0,Keluhan Rendah,2025
+Kabupaten Tuban,31.25,12.57,4.84,1,Keluhan Tinggi,2025
+Kabupaten Tulungagung,32.5,16.56,4.57,1,Keluhan Tinggi,2025
+Kota Batu,26.96,11.18,5.37,2,Rawat Inap Lama,2025
+Kota Blitar,27.33,13.19,6.76,2,Rawat Inap Lama,2025
+Kota Kediri,26.2,12.29,5.93,2,Rawat Inap Lama,2025
+Kota Madiun,36.37,13.82,5.12,1,Keluhan Tinggi,2025
+Kota Malang,29.35,13.27,4.72,0,Keluhan Rendah,2025
+Kota Mojokerto,29.51,10.82,4.13,0,Keluhan Rendah,2025
+Kota Pasuruan,35.23,12.8,4.56,1,Keluhan Tinggi,2025
+Kota Probolinggo,29.48,15.37,5.33,1,Keluhan Tinggi,2025
+Kota Surabaya,29.82,10.97,5.92,2,Rawat Inap Lama,2025
